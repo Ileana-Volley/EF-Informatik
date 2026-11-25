@@ -6,6 +6,25 @@ board = [
     [2, 4, 4, 4, 4]
 ]
 
+
+for zeile in board:
+    for zelle in zeile:
+        print(' -', end='')
+    print(' ')
+    for zelle in zeile:
+        print(f'|{zelle}', end='')
+    print('|')
+
+for zelle in board[0]:
+    print(' -', end='')
+print(' ')
+
+x_achse=int(input('Gib die x-Koordinate ein (1-5):'))
+y_achse=int(input('Gib die y-Koordinate ein (1-5):'))
+
+
+board[x_achse-1][y_achse-1] = ' '
+
 for zeile in board:
     for zelle in zeile:
         print(' -', end='')
