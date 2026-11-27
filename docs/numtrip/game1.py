@@ -22,10 +22,13 @@ def board_anzeigen():
 board_anzeigen()
 
 
-x=int(input('Gib die x-Koordinate ein (1-5):'))
-y=int(input('Gib die y-Koordinate ein (1-5):'))
+def eingabe_koordinaten():
+    x =int(input('Gib die x-Koordinate ein (1-5):'))
+    y =int(input('Gib die y-Koordinate ein (1-5):'))
+    return [x-1,y-1]
 
+x,y = eingabe_koordinaten()
 
-board[x-1][y-1] = ' '
+board[x][y] = ' '
 
 board_anzeigen()
