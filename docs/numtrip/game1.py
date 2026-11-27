@@ -21,10 +21,11 @@ def board_anzeigen():
 
 board_anzeigen()
 
-x_achse=int(input('Gib die x-Koordinate ein (1-5):'))
-y_achse=int(input('Gib die y-Koordinate ein (1-5):'))
+
+x=int(input('Gib die x-Koordinate ein (1-5):'))
+y=int(input('Gib die y-Koordinate ein (1-5):'))
 
 
-board[x_achse-1][y_achse-1] = ' '
+board[x-1][y-1] = ' '
 
 board_anzeigen()
